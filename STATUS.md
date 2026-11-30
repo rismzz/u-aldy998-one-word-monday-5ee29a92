@@ -21,7 +21,7 @@ Ide: Monday dengan satu vokal ditukar (moan + day) — bentuk dan ritmenya persi
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-aldy998-one-word-monday-5ee29a92 (PUBLIC)
-- Commit final: db38ea6003cfbe5b7762c9797daf765093148aac (remote HEAD terverifikasi via API)
+- Commit final: dcd1e64d99cf9acaa62a5fbffdb10df5b4abaa8c (commit yang menambahkan STATUS.md; remote HEAD setelah commit ini)
 - `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - About repo terverifikasi: homepage https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92 + topics makefun, ai-agents, bounties, growth.
